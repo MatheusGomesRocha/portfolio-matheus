@@ -193,3 +193,11 @@ details[open] summary::after{transform:rotate(45deg)}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* Prints reais das demos */
+.visual.shot{padding:0;min-height:0;display:block;background:#0b0d12}
+.visual.shot::after{display:none}
+.visual.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .8s var(--ease)}
+.project:hover .visual.shot img{transform:scale(1.04)}
+.visual.shot::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);background:linear-gradient(135deg,color-mix(in srgb,var(--c) 14%,transparent),transparent 45%)}
+@media (max-width:980px){.visual.shot{aspect-ratio:16/9}}
